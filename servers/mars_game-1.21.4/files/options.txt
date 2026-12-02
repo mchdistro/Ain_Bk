@@ -3,6 +3,8 @@ gamma:0.5
 guiScale:2
 narrator:0
 particles:0
+resourcePacks:["vanilla","fabric","file/Fortnite Storm World Border.zip"]
+incompatibleResourcePacks:["authme","koreanpatch","file/Fortnite Storm World Border.zip"]
 lastServer:
 lang:ko_kr
 attackIndicator:1
