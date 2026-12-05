@@ -8,7 +8,7 @@
   },
   "servers": [
     {
-      "id": "mars_game-1.21.4",
+      "id": "marsGame_v2-1.21.4",
       "name": "화성게임: 탈출 서바이벌",
       "description": "Minecraft 1.21.4 (Fabric v0.19.5)",
       "icon": "https://github.com/mchdistro/Ain_Bk/raw/main/server-icon.png",
@@ -136,7 +136,7 @@
           "type": "FabricMod",
           "artifact": {
             "size": 376047,
-            "url": "https://github.com/mchdistro/Ain_Bk/raw/main/servers/mars_game-1.21.4/fabricmods/required/authme-fabric-9.0.1+1.21.4.jar",
+            "url": "https://github.com/mchdistro/Ain_Bk/raw/main/servers/marsGame_v2-1.21.4/fabricmods/required/authme-fabric-9.0.1+1.21.4.jar",
             "MD5": "3c220399e5c34dae32224818c7acaa6c"
           }
         },
@@ -146,7 +146,7 @@
           "type": "FabricMod",
           "artifact": {
             "size": 11418,
-            "url": "https://github.com/mchdistro/Ain_Bk/raw/main/servers/mars_game-1.21.4/fabricmods/required/blurserveraddress-fabric-1.2.0+mc1.21.2.jar",
+            "url": "https://github.com/mchdistro/Ain_Bk/raw/main/servers/marsGame_v2-1.21.4/fabricmods/required/blurserveraddress-fabric-1.2.0+mc1.21.2.jar",
             "MD5": "1294fe12bfc2d2dbe8e4541c27873fd2"
           }
         },
@@ -156,7 +156,7 @@
           "type": "FabricMod",
           "artifact": {
             "size": 2149128,
-            "url": "https://github.com/mchdistro/Ain_Bk/raw/main/servers/mars_game-1.21.4/fabricmods/required/fabric-api-0.119.4+1.21.4.jar",
+            "url": "https://github.com/mchdistro/Ain_Bk/raw/main/servers/marsGame_v2-1.21.4/fabricmods/required/fabric-api-0.119.4+1.21.4.jar",
             "MD5": "128a8d042180e7c92567342e21a21a6d"
           }
         },
@@ -166,7 +166,7 @@
           "type": "FabricMod",
           "artifact": {
             "size": 111646,
-            "url": "https://github.com/mchdistro/Ain_Bk/raw/main/servers/mars_game-1.21.4/fabricmods/required/gtnick-fabric-1.21.4-2.0.4.jar",
+            "url": "https://github.com/mchdistro/Ain_Bk/raw/main/servers/marsGame_v2-1.21.4/fabricmods/required/gtnick-fabric-1.21.4-2.0.4.jar",
             "MD5": "e65dffe57fffbdbb9f54626695ed630d"
           }
         },
@@ -176,7 +176,7 @@
           "type": "FabricMod",
           "artifact": {
             "size": 2682702,
-            "url": "https://github.com/mchdistro/Ain_Bk/raw/main/servers/mars_game-1.21.4/fabricmods/required/iris-fabric-1.8.8+mc1.21.4.jar",
+            "url": "https://github.com/mchdistro/Ain_Bk/raw/main/servers/marsGame_v2-1.21.4/fabricmods/required/iris-fabric-1.8.8+mc1.21.4.jar",
             "MD5": "59d373e4874efbcb8fb426bdefa588d9"
           }
         },
@@ -186,7 +186,7 @@
           "type": "FabricMod",
           "artifact": {
             "size": 655990,
-            "url": "https://github.com/mchdistro/Ain_Bk/raw/main/servers/mars_game-1.21.4/fabricmods/required/koreanpatch-fabric-1.9.6+mc1.21.3.jar",
+            "url": "https://github.com/mchdistro/Ain_Bk/raw/main/servers/marsGame_v2-1.21.4/fabricmods/required/koreanpatch-fabric-1.9.6+mc1.21.3.jar",
             "MD5": "c95329994b4cc793ec412462543c4f67"
           }
         },
@@ -196,7 +196,7 @@
           "type": "FabricMod",
           "artifact": {
             "size": 12887476,
-            "url": "https://github.com/mchdistro/Ain_Bk/raw/main/servers/mars_game-1.21.4/fabricmods/required/plasmovoice-fabric-1.21.4-2.2.0-beta.2.jar",
+            "url": "https://github.com/mchdistro/Ain_Bk/raw/main/servers/marsGame_v2-1.21.4/fabricmods/required/plasmovoice-fabric-1.21.4-2.2.0-beta.2.jar",
             "MD5": "04d667088abbbf37a3280d6df711e111"
           }
         },
@@ -206,7 +206,7 @@
           "type": "FabricMod",
           "artifact": {
             "size": 1306799,
-            "url": "https://github.com/mchdistro/Ain_Bk/raw/main/servers/mars_game-1.21.4/fabricmods/required/sodium-fabric-0.6.13+mc1.21.4.jar",
+            "url": "https://github.com/mchdistro/Ain_Bk/raw/main/servers/marsGame_v2-1.21.4/fabricmods/required/sodium-fabric-0.6.13+mc1.21.4.jar",
             "MD5": "28922a78d1876ee062e3265f10abcc46"
           }
         },
@@ -215,8 +215,8 @@
           "name": "iris.properties",
           "type": "File",
           "artifact": {
-            "size": 299,
-            "url": "https://github.com/mchdistro/Ain_Bk/raw/main/servers/mars_game-1.21.4/files/config/iris.properties",
+            "size": 315,
+            "url": "https://github.com/mchdistro/Ain_Bk/raw/main/servers/marsGame_v2-1.21.4/files/config/iris.properties",
             "path": "config/iris.properties"
           }
         },
@@ -225,9 +225,20 @@
           "name": "options.txt",
           "type": "File",
           "artifact": {
-            "size": 573,
-            "url": "https://github.com/mchdistro/Ain_Bk/raw/main/servers/mars_game-1.21.4/files/options.txt",
+            "size": 739,
+            "url": "https://github.com/mchdistro/Ain_Bk/raw/main/servers/marsGame_v2-1.21.4/files/options.txt",
             "path": "options.txt"
+          }
+        },
+        {
+          "id": "Fortnite Storm World Border.zip",
+          "name": "Fortnite Storm World Border.zip",
+          "type": "File",
+          "artifact": {
+            "size": 876602,
+            "url": "https://github.com/mchdistro/Ain_Bk/raw/main/servers/marsGame_v2-1.21.4/files/resourcepacks/Fortnite%20Storm%20World%20Border.zip",
+            "MD5": "64de181a55e3a134896886c27c239bb5",
+            "path": "resourcepacks/Fortnite Storm World Border.zip"
           }
         },
         {
@@ -236,20 +247,31 @@
           "type": "File",
           "artifact": {
             "size": 100,
-            "url": "https://github.com/mchdistro/Ain_Bk/raw/main/servers/mars_game-1.21.4/files/servers.dat",
+            "url": "https://github.com/mchdistro/Ain_Bk/raw/main/servers/marsGame_v2-1.21.4/files/servers.dat",
             "MD5": "075bed639b51cfb3348b108982b9ffa9",
             "path": "servers.dat"
           }
         },
         {
-          "id": "AstraLex_V93.0.zip",
-          "name": "AstraLex_V93.0.zip",
+          "id": "ComplementaryReimagined_r5.8.1.zip",
+          "name": "ComplementaryReimagined_r5.8.1.zip",
           "type": "File",
           "artifact": {
-            "size": 3184524,
-            "url": "https://github.com/mchdistro/Ain_Bk/raw/main/servers/mars_game-1.21.4/files/shaderpacks/AstraLex_V93.0.zip",
-            "MD5": "021c95bd3d217b4a7e45997d5127285b",
-            "path": "shaderpacks/AstraLex_V93.0.zip"
+            "size": 546925,
+            "url": "https://github.com/mchdistro/Ain_Bk/raw/main/servers/marsGame_v2-1.21.4/files/shaderpacks/ComplementaryReimagined_r5.8.1.zip",
+            "MD5": "8dbb914ed233d6e8183ce34eb26beaab",
+            "path": "shaderpacks/ComplementaryReimagined_r5.8.1.zip"
+          }
+        },
+        {
+          "id": "ComplementaryUnbound_r5.8.1.zip",
+          "name": "ComplementaryUnbound_r5.8.1.zip",
+          "type": "File",
+          "artifact": {
+            "size": 546928,
+            "url": "https://github.com/mchdistro/Ain_Bk/raw/main/servers/marsGame_v2-1.21.4/files/shaderpacks/ComplementaryUnbound_r5.8.1.zip",
+            "MD5": "0a3553109dbe689a9f76d1aedc8f50c6",
+            "path": "shaderpacks/ComplementaryUnbound_r5.8.1.zip"
           }
         }
       ]
