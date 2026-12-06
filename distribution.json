@@ -161,13 +161,13 @@
           }
         },
         {
-          "id": "com.gitter:gtnick:2.0.4@jar",
-          "name": "GTNick",
+          "id": "dev.gotiger.gtnick.mod:gtnick_client:26.0@jar",
+          "name": "GTNick Client",
           "type": "FabricMod",
           "artifact": {
-            "size": 111646,
-            "url": "https://github.com/mchdistro/Ain_Bk/raw/main/servers/marsGame_v2-1.21.4/fabricmods/required/gtnick-fabric-1.21.4-2.0.4.jar",
-            "MD5": "e65dffe57fffbdbb9f54626695ed630d"
+            "size": 127147,
+            "url": "https://github.com/mchdistro/Ain_Bk/raw/main/servers/marsGame_v2-1.21.4/fabricmods/required/GTNick-Client-1.21.4-fabric-26.0.jar",
+            "MD5": "8ab8094162d92e9df965ef5053452bb2"
           }
         },
         {
