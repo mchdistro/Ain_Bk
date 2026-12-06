@@ -171,6 +171,16 @@
           }
         },
         {
+          "id": "dev.gotiger:gtvideoplayer:26.0@jar",
+          "name": "GTVideoPlayer",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 57692,
+            "url": "https://github.com/mchdistro/Ain_Bk/raw/main/servers/marsGame_v2-1.21.4/fabricmods/required/GTVideoPlayer-Client-1.21.4-fabric-26.0.jar",
+            "MD5": "a311b1d6c3ea2f926e4e6a56a16091a8"
+          }
+        },
+        {
           "id": "generated.fabricmod:iris:1.8.8+mc1.21.4@jar",
           "name": "Iris",
           "type": "FabricMod",
@@ -208,6 +218,16 @@
             "size": 1306799,
             "url": "https://github.com/mchdistro/Ain_Bk/raw/main/servers/marsGame_v2-1.21.4/fabricmods/required/sodium-fabric-0.6.13+mc1.21.4.jar",
             "MD5": "28922a78d1876ee062e3265f10abcc46"
+          }
+        },
+        {
+          "id": "org.watermedia.loaders:watermedia:2.1.23@jar",
+          "name": "WaterMedia",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 37851021,
+            "url": "https://github.com/mchdistro/Ain_Bk/raw/main/servers/marsGame_v2-1.21.4/fabricmods/required/watermedia-2.1.23.jar",
+            "MD5": "e9ca967ff77bf883202e0b44b8d79fa3"
           }
         },
         {
