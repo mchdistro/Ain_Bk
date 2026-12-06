@@ -165,9 +165,9 @@
           "name": "GTNick Client",
           "type": "FabricMod",
           "artifact": {
-            "size": 128210,
+            "size": 128252,
             "url": "https://github.com/mchdistro/Ain_Bk/raw/main/servers/marsGame_v2-1.21.4/fabricmods/required/GTNick-Client-1.21.4-fabric-26.0.jar",
-            "MD5": "2e8ffa3d74e03507b0a8e81ae53441d2"
+            "MD5": "a2cb0f5608ff71bdc5b8970c7215c843"
           }
         },
         {
