@@ -273,6 +273,17 @@
             "MD5": "0a3553109dbe689a9f76d1aedc8f50c6",
             "path": "shaderpacks/ComplementaryUnbound_r5.8.1.zip"
           }
+        },
+        {
+          "id": "test.mp4",
+          "name": "test.mp4",
+          "type": "File",
+          "artifact": {
+            "size": 79290942,
+            "url": "https://cdn.mc.gotiger.dev/test.mp4",
+            "MD5": "b6aab2b93f14cc8ea2ef669a485e80a7",
+            "path": "videos/test.mp4"
+          }
         }
       ]
     }
