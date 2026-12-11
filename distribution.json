@@ -13,7 +13,7 @@
       "description": "Minecraft 1.21.4 (Fabric v0.19.5)",
       "icon": "https://raw.githubusercontent.com/mchdistro/Ain_Bk/main/server-icon.png",
       "version": "1.0.1",
-      "address": "mc.gotiger.dev:20202",
+      "address": "mc.gotiger.dev:20207",
       "minecraftVersion": "1.21.4",
       "discord": {
         "shortId": "<FILL IN OR REMOVE DISCORD OBJECT>",
@@ -268,7 +268,7 @@
           "artifact": {
             "size": 100,
             "url": "https://raw.githubusercontent.com/mchdistro/Ain_Bk/main/servers/marsGame_v2-1.21.4/files/servers.dat",
-            "MD5": "075bed639b51cfb3348b108982b9ffa9",
+            "MD5": "38df9764bdf7ea16275e941034e8708b",
             "path": "servers.dat"
           }
         },

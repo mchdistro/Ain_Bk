@@ -5,7 +5,7 @@
     "name": "화성전쟁: PVP 서바이벌",
     "description": "Minecraft 1.21.4 (Fabric v0.19.5)",
     "icon": "https://raw.githubusercontent.com/mchdistro/Ain_Bk/main/server-icon.png",
-    "address": "mc.gotiger.dev:20202",
+    "address": "mc.gotiger.dev:20207",
     "discord": {
       "shortId": "<FILL IN OR REMOVE DISCORD OBJECT>",
       "largeImageText": "<FILL IN OR REMOVE DISCORD OBJECT>",
