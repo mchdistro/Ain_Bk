@@ -45,7 +45,7 @@
           "artifact": {
             "size": 1984980,
             "MD5": "23bf6a8c5ba938db7d13959a2630357f",
-            "url": "https://github.com/mchdistro/Ain_Bk/raw/main/repo/lib/net/fabricmc/fabric-loader/0.19.5/fabric-loader-0.19.5.jar"
+            "url": "https://raw.githubusercontent.com/mchdistro/Ain_Bk/main/repo/lib/net/fabricmc/fabric-loader/0.19.5/fabric-loader-0.19.5.jar"
           },
           "subModules": [
             {
@@ -55,7 +55,7 @@
               "artifact": {
                 "size": 2862,
                 "MD5": "5ba641bd5838910084580f432ca4111b",
-                "url": "https://github.com/mchdistro/Ain_Bk/raw/main/repo/versions/1.21.4-fabric-0.19.5/1.21.4-fabric-0.19.5.json"
+                "url": "https://raw.githubusercontent.com/mchdistro/Ain_Bk/main/repo/versions/1.21.4-fabric-0.19.5/1.21.4-fabric-0.19.5.json"
               }
             },
             {
@@ -65,7 +65,7 @@
               "artifact": {
                 "size": 126151,
                 "MD5": "9cb72080438acf27f2607002e1444a7b",
-                "url": "https://github.com/mchdistro/Ain_Bk/raw/main/repo/lib/org/ow2/asm/asm/9.10.1/asm-9.10.1.jar"
+                "url": "https://raw.githubusercontent.com/mchdistro/Ain_Bk/main/repo/lib/org/ow2/asm/asm/9.10.1/asm-9.10.1.jar"
               }
             },
             {
@@ -75,7 +75,7 @@
               "artifact": {
                 "size": 35140,
                 "MD5": "6dd9011ec87f65e4b2e14e938c4118e4",
-                "url": "https://github.com/mchdistro/Ain_Bk/raw/main/repo/lib/org/ow2/asm/asm-analysis/9.10.1/asm-analysis-9.10.1.jar"
+                "url": "https://raw.githubusercontent.com/mchdistro/Ain_Bk/main/repo/lib/org/ow2/asm/asm-analysis/9.10.1/asm-analysis-9.10.1.jar"
               }
             },
             {
@@ -85,7 +85,7 @@
               "artifact": {
                 "size": 74840,
                 "MD5": "8eee0b1bdd046baf472eb83dd5e6bb44",
-                "url": "https://github.com/mchdistro/Ain_Bk/raw/main/repo/lib/org/ow2/asm/asm-commons/9.10.1/asm-commons-9.10.1.jar"
+                "url": "https://raw.githubusercontent.com/mchdistro/Ain_Bk/main/repo/lib/org/ow2/asm/asm-commons/9.10.1/asm-commons-9.10.1.jar"
               }
             },
             {
@@ -95,7 +95,7 @@
               "artifact": {
                 "size": 51958,
                 "MD5": "62541e1dc62331408ef31317555bf4fa",
-                "url": "https://github.com/mchdistro/Ain_Bk/raw/main/repo/lib/org/ow2/asm/asm-tree/9.10.1/asm-tree-9.10.1.jar"
+                "url": "https://raw.githubusercontent.com/mchdistro/Ain_Bk/main/repo/lib/org/ow2/asm/asm-tree/9.10.1/asm-tree-9.10.1.jar"
               }
             },
             {
@@ -105,7 +105,7 @@
               "artifact": {
                 "size": 95628,
                 "MD5": "d0892ecb209867805e7d2418e5dc6c42",
-                "url": "https://github.com/mchdistro/Ain_Bk/raw/main/repo/lib/org/ow2/asm/asm-util/9.10.1/asm-util-9.10.1.jar"
+                "url": "https://raw.githubusercontent.com/mchdistro/Ain_Bk/main/repo/lib/org/ow2/asm/asm-util/9.10.1/asm-util-9.10.1.jar"
               }
             },
             {
@@ -115,7 +115,7 @@
               "artifact": {
                 "size": 1539080,
                 "MD5": "9e33b145b2a46fbc70daf532e3705066",
-                "url": "https://github.com/mchdistro/Ain_Bk/raw/main/repo/lib/net/fabricmc/sponge-mixin/0.17.4+mixin.0.8.7/sponge-mixin-0.17.4+mixin.0.8.7.jar"
+                "url": "https://raw.githubusercontent.com/mchdistro/Ain_Bk/main/repo/lib/net/fabricmc/sponge-mixin/0.17.4+mixin.0.8.7/sponge-mixin-0.17.4+mixin.0.8.7.jar"
               }
             },
             {
@@ -125,7 +125,7 @@
               "artifact": {
                 "size": 701826,
                 "MD5": "d0f4187a62328d4a95f3428434efbd48",
-                "url": "https://github.com/mchdistro/Ain_Bk/raw/main/repo/lib/net/fabricmc/intermediary/1.21.4/intermediary-1.21.4.jar"
+                "url": "https://raw.githubusercontent.com/mchdistro/Ain_Bk/main/repo/lib/net/fabricmc/intermediary/1.21.4/intermediary-1.21.4.jar"
               }
             }
           ]
@@ -136,7 +136,7 @@
           "type": "FabricMod",
           "artifact": {
             "size": 376047,
-            "url": "https://github.com/mchdistro/Ain_Bk/raw/main/servers/marsGame_v2-1.21.4/fabricmods/required/authme-fabric-9.0.1+1.21.4.jar",
+            "url": "https://raw.githubusercontent.com/mchdistro/Ain_Bk/main/servers/marsGame_v2-1.21.4/fabricmods/required/authme-fabric-9.0.1+1.21.4.jar",
             "MD5": "3c220399e5c34dae32224818c7acaa6c"
           }
         },
@@ -146,7 +146,7 @@
           "type": "FabricMod",
           "artifact": {
             "size": 11418,
-            "url": "https://github.com/mchdistro/Ain_Bk/raw/main/servers/marsGame_v2-1.21.4/fabricmods/required/blurserveraddress-fabric-1.2.0+mc1.21.2.jar",
+            "url": "https://raw.githubusercontent.com/mchdistro/Ain_Bk/main/servers/marsGame_v2-1.21.4/fabricmods/required/blurserveraddress-fabric-1.2.0+mc1.21.2.jar",
             "MD5": "1294fe12bfc2d2dbe8e4541c27873fd2"
           }
         },
@@ -156,7 +156,7 @@
           "type": "FabricMod",
           "artifact": {
             "size": 2149128,
-            "url": "https://github.com/mchdistro/Ain_Bk/raw/main/servers/marsGame_v2-1.21.4/fabricmods/required/fabric-api-0.119.4+1.21.4.jar",
+            "url": "https://raw.githubusercontent.com/mchdistro/Ain_Bk/main/servers/marsGame_v2-1.21.4/fabricmods/required/fabric-api-0.119.4+1.21.4.jar",
             "MD5": "128a8d042180e7c92567342e21a21a6d"
           }
         },
@@ -166,7 +166,7 @@
           "type": "FabricMod",
           "artifact": {
             "size": 128448,
-            "url": "https://github.com/mchdistro/Ain_Bk/raw/main/servers/marsGame_v2-1.21.4/fabricmods/required/GTNick-Client-1.21.4-fabric-26.0.jar",
+            "url": "https://raw.githubusercontent.com/mchdistro/Ain_Bk/main/servers/marsGame_v2-1.21.4/fabricmods/required/GTNick-Client-1.21.4-fabric-26.0.jar",
             "MD5": "0c4a0375f15a6659e4f43bd61c94530c"
           }
         },
@@ -176,7 +176,7 @@
           "type": "FabricMod",
           "artifact": {
             "size": 57692,
-            "url": "https://github.com/mchdistro/Ain_Bk/raw/main/servers/marsGame_v2-1.21.4/fabricmods/required/GTVideoPlayer-Client-1.21.4-fabric-26.0.jar",
+            "url": "https://raw.githubusercontent.com/mchdistro/Ain_Bk/main/servers/marsGame_v2-1.21.4/fabricmods/required/GTVideoPlayer-Client-1.21.4-fabric-26.0.jar",
             "MD5": "a311b1d6c3ea2f926e4e6a56a16091a8"
           }
         },
@@ -186,7 +186,7 @@
           "type": "FabricMod",
           "artifact": {
             "size": 2682702,
-            "url": "https://github.com/mchdistro/Ain_Bk/raw/main/servers/marsGame_v2-1.21.4/fabricmods/required/iris-fabric-1.8.8+mc1.21.4.jar",
+            "url": "https://raw.githubusercontent.com/mchdistro/Ain_Bk/main/servers/marsGame_v2-1.21.4/fabricmods/required/iris-fabric-1.8.8+mc1.21.4.jar",
             "MD5": "59d373e4874efbcb8fb426bdefa588d9"
           }
         },
@@ -196,7 +196,7 @@
           "type": "FabricMod",
           "artifact": {
             "size": 655990,
-            "url": "https://github.com/mchdistro/Ain_Bk/raw/main/servers/marsGame_v2-1.21.4/fabricmods/required/koreanpatch-fabric-1.9.6+mc1.21.3.jar",
+            "url": "https://raw.githubusercontent.com/mchdistro/Ain_Bk/main/servers/marsGame_v2-1.21.4/fabricmods/required/koreanpatch-fabric-1.9.6+mc1.21.3.jar",
             "MD5": "c95329994b4cc793ec412462543c4f67"
           }
         },
@@ -206,7 +206,7 @@
           "type": "FabricMod",
           "artifact": {
             "size": 12887476,
-            "url": "https://github.com/mchdistro/Ain_Bk/raw/main/servers/marsGame_v2-1.21.4/fabricmods/required/plasmovoice-fabric-1.21.4-2.2.0-beta.2.jar",
+            "url": "https://raw.githubusercontent.com/mchdistro/Ain_Bk/main/servers/marsGame_v2-1.21.4/fabricmods/required/plasmovoice-fabric-1.21.4-2.2.0-beta.2.jar",
             "MD5": "04d667088abbbf37a3280d6df711e111"
           }
         },
@@ -216,7 +216,7 @@
           "type": "FabricMod",
           "artifact": {
             "size": 1306799,
-            "url": "https://github.com/mchdistro/Ain_Bk/raw/main/servers/marsGame_v2-1.21.4/fabricmods/required/sodium-fabric-0.6.13+mc1.21.4.jar",
+            "url": "https://raw.githubusercontent.com/mchdistro/Ain_Bk/main/servers/marsGame_v2-1.21.4/fabricmods/required/sodium-fabric-0.6.13+mc1.21.4.jar",
             "MD5": "28922a78d1876ee062e3265f10abcc46"
           }
         },
@@ -226,7 +226,7 @@
           "type": "FabricMod",
           "artifact": {
             "size": 37851021,
-            "url": "https://github.com/mchdistro/Ain_Bk/raw/main/servers/marsGame_v2-1.21.4/fabricmods/required/watermedia-2.1.23.jar",
+            "url": "https://raw.githubusercontent.com/mchdistro/Ain_Bk/main/servers/marsGame_v2-1.21.4/fabricmods/required/watermedia-2.1.23.jar",
             "MD5": "e9ca967ff77bf883202e0b44b8d79fa3"
           }
         },
@@ -236,7 +236,7 @@
           "type": "File",
           "artifact": {
             "size": 315,
-            "url": "https://github.com/mchdistro/Ain_Bk/raw/main/servers/marsGame_v2-1.21.4/files/config/iris.properties",
+            "url": "https://raw.githubusercontent.com/mchdistro/Ain_Bk/main/servers/marsGame_v2-1.21.4/files/config/iris.properties",
             "path": "config/iris.properties"
           }
         },
@@ -246,7 +246,7 @@
           "type": "File",
           "artifact": {
             "size": 739,
-            "url": "https://github.com/mchdistro/Ain_Bk/raw/main/servers/marsGame_v2-1.21.4/files/options.txt",
+            "url": "https://raw.githubusercontent.com/mchdistro/Ain_Bk/main/servers/marsGame_v2-1.21.4/files/options.txt",
             "path": "options.txt"
           }
         },
@@ -256,7 +256,7 @@
           "type": "File",
           "artifact": {
             "size": 876602,
-            "url": "https://github.com/mchdistro/Ain_Bk/raw/main/servers/marsGame_v2-1.21.4/files/resourcepacks/Fortnite%20Storm%20World%20Border.zip",
+            "url": "https://raw.githubusercontent.com/mchdistro/Ain_Bk/main/servers/marsGame_v2-1.21.4/files/resourcepacks/Fortnite%20Storm%20World%20Border.zip",
             "MD5": "64de181a55e3a134896886c27c239bb5",
             "path": "resourcepacks/Fortnite Storm World Border.zip"
           }
@@ -267,7 +267,7 @@
           "type": "File",
           "artifact": {
             "size": 100,
-            "url": "https://github.com/mchdistro/Ain_Bk/raw/main/servers/marsGame_v2-1.21.4/files/servers.dat",
+            "url": "https://raw.githubusercontent.com/mchdistro/Ain_Bk/main/servers/marsGame_v2-1.21.4/files/servers.dat",
             "MD5": "075bed639b51cfb3348b108982b9ffa9",
             "path": "servers.dat"
           }
@@ -278,7 +278,7 @@
           "type": "File",
           "artifact": {
             "size": 546925,
-            "url": "https://github.com/mchdistro/Ain_Bk/raw/main/servers/marsGame_v2-1.21.4/files/shaderpacks/ComplementaryReimagined_r5.8.1.zip",
+            "url": "https://raw.githubusercontent.com/mchdistro/Ain_Bk/main/servers/marsGame_v2-1.21.4/files/shaderpacks/ComplementaryReimagined_r5.8.1.zip",
             "MD5": "8dbb914ed233d6e8183ce34eb26beaab",
             "path": "shaderpacks/ComplementaryReimagined_r5.8.1.zip"
           }
@@ -289,7 +289,7 @@
           "type": "File",
           "artifact": {
             "size": 546928,
-            "url": "https://github.com/mchdistro/Ain_Bk/raw/main/servers/marsGame_v2-1.21.4/files/shaderpacks/ComplementaryUnbound_r5.8.1.zip",
+            "url": "https://raw.githubusercontent.com/mchdistro/Ain_Bk/main/servers/marsGame_v2-1.21.4/files/shaderpacks/ComplementaryUnbound_r5.8.1.zip",
             "MD5": "0a3553109dbe689a9f76d1aedc8f50c6",
             "path": "shaderpacks/ComplementaryUnbound_r5.8.1.zip"
           }
