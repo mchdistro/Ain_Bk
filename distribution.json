@@ -299,9 +299,9 @@
           "name": "PV.mp4",
           "type": "File",
           "artifact": {
-            "size": 301063447,
+            "size": 301552689,
             "url": "https://cdn.mc.gotiger.dev/PV.mp4",
-            "MD5": "81b920dc21f824bbf6259ef17f8f2a08",
+            "MD5": "dd149b6f8b898f1de3f8c5b74246cdba",
             "path": "videos/PV.mp4"
           }
         }
