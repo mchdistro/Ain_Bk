@@ -201,13 +201,13 @@
           }
         },
         {
-          "id": "su.plo.voice:plasmovoice:2.2.0-beta.2@jar",
+          "id": "su.plo.voice:plasmovoice:2.2.0@jar",
           "name": "Plasmo Voice",
           "type": "FabricMod",
           "artifact": {
-            "size": 12887476,
-            "url": "https://raw.githubusercontent.com/mchdistro/Ain_Bk/main/servers/marsGame_v2-1.21.4/fabricmods/required/plasmovoice-fabric-1.21.4-2.2.0-beta.2.jar",
-            "MD5": "04d667088abbbf37a3280d6df711e111"
+            "size": 14498714,
+            "url": "https://raw.githubusercontent.com/mchdistro/Ain_Bk/main/servers/marsGame_v2-1.21.4/fabricmods/required/plasmovoice-fabric-1.21.4-2.2.0.jar",
+            "MD5": "c6339c145e7384dea93e8ffb454a3104"
           }
         },
         {
